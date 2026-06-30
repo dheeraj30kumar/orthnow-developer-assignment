@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>OrthoNow Booking</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+<h2>Book Appointment</h2>
+
+<div id="step1">
+
+<h3>Step 1</h3>
+
+<select id="clinic">
+<option value="">Select Clinic</option>
+<option>Mumbai</option>
+<option>Delhi</option>
+<option>Hyderabad</option>
+<option>Chennai</option>
+</select>
+
+<br><br>
+
+<select id="specialty">
+<option value="">Select Specialty</option>
+<option>Orthopaedics</option>
+<option>Sports Injury</option>
+<option>Spine Care</option>
+</select>
+
+<br><br>
+
+<button id="step1Btn">Next</button>
+
+</div>
+
+<div id="step2" style="display:none;">
+
+<h3>Step 2</h3>
+
+<input id="name" placeholder="Full Name">
+
+<br><br>
+
+<input id="phone" placeholder="Phone">
+
+<br><br>
+
+<input id="date" type="date">
+
+<br><br>
+
+<button id="step2Btn">Next</button>
+
+</div>
+
+<div id="step3" style="display:none;">
+
+<h3>Step 3</h3>
+
+<p>Confirm Appointment</p>
+
+<button id="confirmBtn">Confirm Booking</button>
+
+</div>
+
+<h3 id="success"></h3>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
