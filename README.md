@@ -1,6 +1,7 @@
 # orthnow-developer-assignment
 
 OrthoNow's website has the following key interactions: 
+
 • Appointment booking form - 3 steps: (1) select clinic location + specialty, (2) enter 
 name/phone/preferred date, (3) confirm booking 
 
@@ -15,6 +16,7 @@ name/phone/preferred date, (3) confirm booking
 • Blog article reads - scroll depth matters here 
 
 Deliver the following: 
+
 • A complete GTM event schema - every event you would implement, in a structured table. For 
 each event: Event Name, Trigger Type, Key Parameters (minimum 3 per event), and which 
 GA4 report or audience this event feeds into. 
